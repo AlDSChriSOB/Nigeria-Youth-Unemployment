@@ -1,0 +1,73 @@
+{
+  "source": "https://nigerianstat.gov.ng/pdfuploads/NLFS_Q2_2024.pdf",
+  "catalogue": "https://microdata.nigerianstat.gov.ng/index.php/catalog/152/related-materials",
+  "pdf_sha256": "a01bf5911c481bedd23d2d5886a3c1d2b436cf758a0384991cbb97f58dd3eef9",
+  "source_sections": "Key Labour Market Indicators table and Youth NEET Estimate section",
+  "rows": [
+    {
+      "period": "2022-Q4",
+      "youth_unemployment_pct": 8.3,
+      "overall_unemployment_pct": 5.3,
+      "urban_unemployment_pct": 6.3,
+      "rural_unemployment_pct": 4.0,
+      "informal_employment_pct": 93.5,
+      "youth_neet_pct": null,
+      "youth_minus_overall_pp": 3.0
+    },
+    {
+      "period": "2023-Q1",
+      "youth_unemployment_pct": 6.9,
+      "overall_unemployment_pct": 4.1,
+      "urban_unemployment_pct": 5.4,
+      "rural_unemployment_pct": 2.9,
+      "informal_employment_pct": 92.6,
+      "youth_neet_pct": null,
+      "youth_minus_overall_pp": 2.8
+    },
+    {
+      "period": "2023-Q2",
+      "youth_unemployment_pct": 7.2,
+      "overall_unemployment_pct": 4.2,
+      "urban_unemployment_pct": 5.9,
+      "rural_unemployment_pct": 2.5,
+      "informal_employment_pct": 92.7,
+      "youth_neet_pct": null,
+      "youth_minus_overall_pp": 3.0
+    },
+    {
+      "period": "2023-Q3",
+      "youth_unemployment_pct": 8.6,
+      "overall_unemployment_pct": 5.0,
+      "urban_unemployment_pct": 6.0,
+      "rural_unemployment_pct": 4.0,
+      "informal_employment_pct": 92.3,
+      "youth_neet_pct": null,
+      "youth_minus_overall_pp": 3.6
+    },
+    {
+      "period": "2024-Q1",
+      "youth_unemployment_pct": 8.4,
+      "overall_unemployment_pct": 5.3,
+      "urban_unemployment_pct": 6.0,
+      "rural_unemployment_pct": 4.3,
+      "informal_employment_pct": 92.7,
+      "youth_neet_pct": 14.4,
+      "youth_minus_overall_pp": 3.1
+    },
+    {
+      "period": "2024-Q2",
+      "youth_unemployment_pct": 6.5,
+      "overall_unemployment_pct": 4.3,
+      "urban_unemployment_pct": 5.2,
+      "rural_unemployment_pct": 2.8,
+      "informal_employment_pct": 93.0,
+      "youth_neet_pct": 12.5,
+      "youth_minus_overall_pp": 2.2
+    }
+  ],
+  "youth_neet_by_sex_2024_q2": {
+    "female_pct": 14.3,
+    "male_pct": 10.9,
+    "gap_pp": 3.4
+  }
+}
